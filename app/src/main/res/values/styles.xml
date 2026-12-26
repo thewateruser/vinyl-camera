@@ -1,0 +1,8 @@
+<resources>
+    <color name="ic_bg">#FF6B2E1F</color>
+    <color name="bg">#FF14120F</color>
+    <style name="Theme.Vinyl" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorAccent">#FFE8A33D</item>
+    </style>
+</resources>

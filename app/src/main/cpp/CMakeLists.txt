@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22)
+project(vinyl CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_library(vinyl SHARED jni.cpp engine.cpp align.cpp)
+target_compile_options(vinyl PRIVATE -O3 -ffast-math -Wall -Wno-unused-parameter)
+target_link_options(vinyl PRIVATE -Wl,-z,max-page-size=16384)
+target_link_libraries(vinyl log)
